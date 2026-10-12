@@ -10,7 +10,6 @@ head(mtcars)
 # Check what the dataset looks like
 str(mtcars)
 
-# Try out some generic functions
 
 # Print the dataset
 print(mtcars)
@@ -84,5 +83,4 @@ slotNames(s4_obj)
 # See what summary() does with the S3 object
 summary(s3_obj)
 
-# There is no custom summary method for this class,
-# so R uses its default summary method
+
