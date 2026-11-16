@@ -1,0 +1,72 @@
+---
+title: "My R Markdown Primer"
+author: "Johan Alvis"
+date: "2026-11-16"
+output: html_document
+---
+
+Introduction
+
+R Markdown is a feature in RStudio that allows you to combine regular writing with R code in the same document. Instead of writing a report separately and adding your results afterward, you can write explanations and run code in one place. The document can then be converted into formats like HTML or PDF. This is useful because it keeps the code and its results together, making it easier to understand how an analysis was completed.
+
+Working with Markdown
+
+Markdown is useful for organizing text in an R Markdown document. For example, I can use headings to separate different sections of my assignment and bold text to make certain words stand out. I can also use italics when I want to emphasize something. These formatting options make it easier to organize a document without having to do much extra work.
+
+Math Expressions
+
+R Markdown also lets me include math equations in my documents using LaTeX. For example, I can write a simple equation like $2 + 2 = 4$ directly into a paragraph. I can also display an equation on its own, such as:
+
+$$
+y = mx + b
+$$
+
+This gives me a way to include math in my assignments without having to create a separate image of the equation.
+
+Working with Data
+
+R Markdown allows you to run R code directly inside a document. This means you can write about a dataset and display the results without having to run the code separately. For this example, I will use the built-in mtcars dataset in R to look at some basic information
+about the data.
+
+```{r}
+head(mtcars)
+
+summary(mtcars)
+
+```
+
+After looking at the summary statistics, I can also use R Markdown to create visualizations. For this example, I will create a scatterplot to compare car weight and fuel efficiency. This helps show how the two variables are related.
+
+```{r}
+library(ggplot2)
+
+ggplot(mtcars, aes(x = wt, y = mpg)) +
+  geom_point() +
+  labs(
+    title = "Car Weight vs. Fuel Efficiency",
+    x = "Weight",
+    y = "Miles Per Gallon"
+  )
+```
+
+
+Conclusion
+
+Working with R Markdown helped me understand how writing and coding can be combined in one document. Instead of having to run code separately and copy the results into a report, I can have R Markdown generate the results for me. I also learned how to use Markdown for formatting and LaTeX for mathematical expressions. One thing I found useful was being able to include graphs and summary statistics directly in the document. Overall, I think R Markdown makes it easier to organize an analysis and show how the results were produced compared to writing a regular report.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
