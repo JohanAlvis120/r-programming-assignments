@@ -70,7 +70,7 @@ Dataset links:
 - [Download first file](https://huggingface.co/datasets/IVproger/rawg-games-dataset-updated/resolve/main/data/train-00000-of-00002.parquet)
 - [Download second file](https://huggingface.co/datasets/IVproger/rawg-games-dataset-updated/resolve/main/data/train-00001-of-00002.parquet)
 
-After downloading both files, users will need to load the data into R before using the GameTrends functions.
+After downloading both files, you'll need to load the dataset into R before using the GameTrends functions
 
 ## License 
 
