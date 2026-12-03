@@ -3,13 +3,13 @@ Title: Video Game Industry Trends and Analysis
 Version: 0.0.0.9000
 Authors@R:
     person("Johan", "Alvis", email = "jalvis@usf.edu", role = c("aut", "cre"))
-Description: GameTrends provides tools for exploring trends and patterns in
-    video game industry data. The package is designed to help users analyze
-    video game sales, genres, platforms, and publishers using statistical
-    summaries and visualizations.
+Description: Provides tools for exploring video game industry and player
+    trends, including release patterns, genres, platforms, player ratings,
+    and estimated playtime.
 Depends:
     R (>= 3.1.2)
 License: CC0
 Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
