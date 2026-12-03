@@ -61,8 +61,16 @@ rating_analysis(games, "Rating")
 ```
 ## Dataset
 
-The functions in GameTrends are designed to work with video game datasets provided by the user. The dataset should contain columns that match the type 
-of analysis being performed, such as genre, platform, playtime, or rating.
+GameTrends uses the RAWG Games Dataset.
+
+
+Dataset links:
+
+
+-[Download first file](https://huggingface.co/datasets/IVproger/rawg-games-dataset-updated/resolve/main/data/train-00000-of-00002.parquet)
+- [Download second file](https://huggingface.co/datasets/IVproger/rawg-games-dataset-updated/resolve/main/data/train-00001-of-00002.parquet)
+
+After downloading both files, users will need to load the data into R before using the GameTrends functions.
 
 ## License 
 
