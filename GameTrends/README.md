@@ -17,6 +17,10 @@ devtools::install_github(
   subdir = "GameTrends"
 )
 ```
+Once installed then load it using 
+```r
+library(GameTrends)
+```
 ## Functions
 
 game_summary(): Creates a summary of a video game dataset. This function also uses a custom S3 class and print method.
