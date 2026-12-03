@@ -7,7 +7,7 @@
 #' games <- data.frame(
 #'   Genre = c("Action", "RPG", "Action", "Sports", "RPG")
 #' )
-#' genre_analysis(games, "Genre")
+#' genre_analysis(games, "genre")
 #' @export
 #'
 genre_analysis <- function(data, genre) {

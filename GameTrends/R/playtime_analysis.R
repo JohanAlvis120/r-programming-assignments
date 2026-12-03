@@ -7,7 +7,7 @@
 #' games <- data.frame(
 #'   Playtime = c(10, 20, 30, 40, 50)
 #' )
-#' playtime_analysis(games, "Playtime")
+#' playtime_analysis(games, "playtime")
 #' @export
 #'
 playtime_analysis <- function(data, playtime) {

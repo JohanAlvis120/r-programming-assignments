@@ -7,7 +7,7 @@
 #' games <- data.frame(
 #'   Platform = c("PC", "PS5", "PC", "Switch", "PS5")
 #' )
-#' platform_analysis(games, "Platform")
+#' platform_analysis(games, "platform")
 #' @export
 #'
 platform_analysis <- function(data, platform) {

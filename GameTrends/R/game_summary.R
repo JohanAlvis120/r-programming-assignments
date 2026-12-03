@@ -3,7 +3,14 @@
 #' @param data A video game dataset.
 #' @return A summary of the dataset with the game_summary class.
 #' @examples
-#' game_summary(mtcars)
+#' games <- data.frame(
+#'   Genre = c("Action", "RPG", "Sports"),
+#'   Platform = c("PC", "PS5", "Xbox"),
+#'   Rating = c(8.5, 9.0, 7.5),
+#'   Playtime = c(12, 35, 8)
+#' )
+#'
+#' game_summary(games)
 #' @export
 game_summary <- function(data) {
   if (!is.data.frame(data)) {
