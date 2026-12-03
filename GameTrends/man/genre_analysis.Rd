@@ -23,5 +23,5 @@ counts number of games in each genre
 games <- data.frame(
   Genre = c("Action", "RPG", "Action", "Sports", "RPG")
 )
-genre_analysis(games, "Genre")
+genre_analysis(games, "genre")
 }

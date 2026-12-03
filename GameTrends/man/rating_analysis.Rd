@@ -21,5 +21,5 @@ average rating of video games
 games <- data.frame(
   Rating = c(7, 8, 9, 6, 10)
 )
-rating_analysis(games, "Rating")
+rating_analysis(games, "rating")
 }

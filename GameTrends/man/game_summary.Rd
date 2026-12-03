@@ -16,5 +16,12 @@ A summary of the dataset with the game_summary class.
 game summary of dataset
 }
 \examples{
-game_summary(mtcars)
+games <- data.frame(
+  Genre = c("Action", "RPG", "Sports"),
+  Platform = c("PC", "PS5", "Xbox"),
+  Rating = c(8.5, 9.0, 7.5),
+  Playtime = c(12, 35, 8)
+)
+
+game_summary(games)
 }
